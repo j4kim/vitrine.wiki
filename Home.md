@@ -9,4 +9,4 @@ Welcome to the vitrine wiki!
 | Afficher une carte depuis Google-map | Joaquim | 1 h | |0%||
 | Récupérérer la position GPS | Joaquim | 2 h | |0%||
 | Dessiner une forme quelconque à une certaine position sur la carte | Joaquim | 3 h | |0%||
-| Récupérer une photo depuis l'application camera du téléphone | ?| 3 h | |0%||
+| Récupérer une photo depuis l'application camera du téléphone | ?| 2 h | |0%||
