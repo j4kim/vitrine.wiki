@@ -6,7 +6,7 @@ Le cahier des charges se trouve [ici](../cahier des charges)
 * Communication client-serveur
 * Affichage map (boutons cliquables autour d'un point)
 * Récupérer une photo
-* Position
+* Position GPS
 
 # Maquettes
 ![](http://i.imgur.com/XnYgOxi.jpg)
