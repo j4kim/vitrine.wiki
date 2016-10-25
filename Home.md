@@ -4,7 +4,7 @@ Welcome to the vitrine wiki!
 
 | Activité      | Attribué à        | Temps estimé | Temps effectif |Avancement| Remarques |
 | ------------- |:-------------:    |  :--------:  |:-------------: |:-------------: |----------:|
-| Application-test de communication avec un serveur (PHP ?) | Loris | 3 h | |0%||
+| Application-test de communication avec un serveur (PHP ?) | Loris | 3 h | 2h |75%|La communication fonctionne, il reste a envoyer du json|
 | Récupération d'une valeur dans une base de données | Loris | 2 h | |0%||
 | Afficher une carte depuis Google-map | Joaquim | 1 h | 1 h |50%| Suivi [Les premiers pas de la Map Android API](https://developers.google.com/maps/documentation/android-api/start?hl=fr)|
 | Récupérérer la position GPS | Joaquim | 2 h | |0%||
